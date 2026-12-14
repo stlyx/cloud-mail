@@ -1,9 +1,15 @@
 name = "${NAME}"
 main = "src/index.js"
 compatibility_date = "2025-06-04"
+workers_dev = false
+preview_urls = false
 
 [observability]
 enabled = true
+
+[[routes]]
+pattern = "${CUSTOM_DOMAIN}"
+custom_domain = true
 
 [[d1_databases]]
 binding = "db"
